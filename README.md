@@ -1,6 +1,9 @@
 # explorer_folder
 
 # create db , table and insert data
+
+CREATE DATABASE db_demo;
+
 CREATE TABLE folders (
   id SERIAL PRIMARY KEY,
   name VARCHAR(255) NOT NULL,
